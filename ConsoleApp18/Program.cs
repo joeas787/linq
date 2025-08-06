@@ -6,6 +6,7 @@ namespace ConsoleApp18
     {
         static void Main(string[] args)
         {
+            
             var r = ListGenerators.ProductList.Where(p => p.UnitsInStock == 0);
             var r1 = ListGenerators.ProductList.Where(p => p.UnitsInStock == 0&&p.UnitPrice>3);
             String[] Arr = { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
